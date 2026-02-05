@@ -1,0 +1,29 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# API Keys and Secrets - IMPORTANT!
+configs/api_keys.py
+configs/api_config.json
+*.env
+.env
+
+# Parsed logs with sensitive data
+logs/parsed/*.json
+logs/parsed/*.csv
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
