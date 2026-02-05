@@ -1,0 +1,33 @@
+======================================================================
+🤖 AUTOMATED RESPONSE REPORT
+======================================================================
+
+Total Alerts Processed: 3
+  - Blocked: 0
+  - No Action: 3
+  - Failed: 0
+
+======================================================================
+
+ACTION #1
+  IP: 118.25.6.39
+  Attack Type: Brute Force
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #2
+  IP: 192.168.1.50
+  Attack Type: Unauthorized Access
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #3
+  IP: 203.0.113.5
+  Attack Type: Unauthorized Access
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+======================================================================

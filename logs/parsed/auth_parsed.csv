@@ -1,0 +1,7 @@
+timestamp,ip,action,username
+2025-01-26 10:30:45,192.168.1.50,failed_login,admin
+2025-01-26 10:31:12,192.168.1.51,success_login,john
+2025-01-26 10:32:01,192.168.1.50,failed_login,admin
+2025-01-26 10:33:45,192.168.1.50,failed_login,admin
+2025-01-26 10:35:20,10.0.0.5,success_login,alice
+2025-01-26 10:36:10,192.168.1.50,failed_login,admin

@@ -1,0 +1,21 @@
+======================================================================
+🚫 UNAUTHORIZED ACCESS ALERTS
+======================================================================
+
+ALERT #1\  Attacker IP: 192.168.1.50
+  Total Attempts: 3
+  Unique Paths: 1
+  Paths Accessed: /admin
+  HTTP Status Codes: 401
+  Time Range: 26/Jan/2025:10:30:45 to 26/Jan/2025:10:31:15
+  Severity: 🟡 HIGH
+
+ALERT #2\  Attacker IP: 203.0.113.5
+  Total Attempts: 3
+  Unique Paths: 3
+  Paths Accessed: /admin/users, /config.php, /admin/login
+  HTTP Status Codes: 403
+  Time Range: 26/Jan/2025:10:33:00 to 26/Jan/2025:10:33:30
+  Severity: 🔴 CRITICAL
+
+======================================================================

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "203.0.113.5",
+    "reason": "Port Scan - High abuse confidence: 95%",
+    "threat_level": "\ud83d\udd34 CRITICAL",
+    "blocked_at": "2026-02-01 11:08:10"
+  },
+  {
+    "ip": "198.51.100.10",
+    "reason": "Port Scan - High threat + Port Scan",
+    "threat_level": "\ud83d\udfe0 HIGH",
+    "blocked_at": "2026-02-01 11:08:10"
+  }
+]

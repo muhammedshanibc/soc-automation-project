@@ -1,0 +1,12 @@
+======================================================================
+🔒 SECURITY DETECTION SUMMARY
+======================================================================
+
+Total Alerts: 5
+
+Individual Reports:
+  - Brute Force: logs/parsed/brute_force_alerts.txt
+  - Port Scans: logs/parsed/port_scan_alerts.txt
+  - Unauthorized Access: logs/parsed/unauthorized_access_alerts.txt
+
+======================================================================

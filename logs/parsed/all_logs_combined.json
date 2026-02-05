@@ -1,0 +1,130 @@
+[
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:30:45",
+    "ip": "192.168.1.50",
+    "action": "failed_login",
+    "username": "admin"
+  },
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:31:12",
+    "ip": "192.168.1.51",
+    "action": "success_login",
+    "username": "john"
+  },
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:32:01",
+    "ip": "192.168.1.50",
+    "action": "failed_login",
+    "username": "admin"
+  },
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:33:45",
+    "ip": "192.168.1.50",
+    "action": "failed_login",
+    "username": "admin"
+  },
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:35:20",
+    "ip": "10.0.0.5",
+    "action": "success_login",
+    "username": "alice"
+  },
+  {
+    "type": "auth",
+    "timestamp": "2025-01-26 10:36:10",
+    "ip": "192.168.1.50",
+    "action": "failed_login",
+    "username": "admin"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:10",
+    "action": "DENY",
+    "ip": "203.0.113.5",
+    "port": "80",
+    "protocol": "TCP",
+    "threat_type": "SYN_FLOOD"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:15",
+    "action": "ALLOW",
+    "ip": "192.168.1.100",
+    "port": "443",
+    "protocol": "TCP",
+    "threat_type": "NORMAL"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:20",
+    "action": "DENY",
+    "ip": "198.51.100.10",
+    "port": "22",
+    "protocol": "TCP",
+    "threat_type": "BRUTE_FORCE"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:25",
+    "action": "DENY",
+    "ip": "203.0.113.5",
+    "port": "80",
+    "protocol": "TCP",
+    "threat_type": "SYN_FLOOD"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:30",
+    "action": "ALLOW",
+    "ip": "192.168.1.101",
+    "port": "443",
+    "protocol": "TCP",
+    "threat_type": "NORMAL"
+  },
+  {
+    "type": "firewall",
+    "timestamp": "2025-01-26 14:22:35",
+    "action": "DENY",
+    "ip": "198.51.100.10",
+    "port": "22",
+    "protocol": "TCP",
+    "threat_type": "BRUTE_FORCE"
+  },
+  {
+    "type": "nginx",
+    "ip": "192.168.1.50",
+    "timestamp": "26/Jan/2025:10:30:45",
+    "method": "GET",
+    "path": "/admin",
+    "status_code": "401"
+  },
+  {
+    "type": "nginx",
+    "ip": "10.0.0.5",
+    "timestamp": "26/Jan/2025:10:31:12",
+    "method": "GET",
+    "path": "/index.html",
+    "status_code": "200"
+  },
+  {
+    "type": "nginx",
+    "ip": "192.168.1.50",
+    "timestamp": "26/Jan/2025:10:32:01",
+    "method": "POST",
+    "path": "/login",
+    "status_code": "403"
+  },
+  {
+    "type": "nginx",
+    "ip": "203.0.113.5",
+    "timestamp": "26/Jan/2025:10:33:45",
+    "method": "GET",
+    "path": "/admin",
+    "status_code": "401"
+  }
+]

@@ -1,0 +1,17 @@
+======================================================================
+🔒 BRUTE_FORCE ALERTS - THREAT INTELLIGENCE ENRICHED
+======================================================================
+
+ALERT #1
+----------------------------------------------------------------------
+  Ip: 118.25.6.39\n  Failed Attempts: 5\n  Start Time: 2025-01-26 15:00:00\n  End Time: 2025-01-26 15:02:00\n  Targeted Users: ['root']\n
+  🌐 THREAT INTELLIGENCE:
+     Threat Level: 🟢 LOW
+     Description: Minor reports
+     Abuse Confidence: 12%
+     Total Reports: 3
+     Country: CN
+     ISP: Tencent Cloud Computing (Beijing) Co., Ltd
+
+======================================================================
+
